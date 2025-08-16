@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+PRODID:-//ChatGPT//Schoolvakanties Vlaanderen 2025-2026//NL
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4b660fbd-19d3-4930-a69d-521b44101235@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Herfstvakantie (Vlaanderen)
+END:VALARM
+SUMMARY:Herfstvakantie (Vlaanderen)
+DTSTART;VALUE=DATE:20251027
+DTEND;VALUE=DATE:20251103
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+BEGIN:VEVENT
+UID:151b06fe-dbcb-4403-8047-d5f6c71930f5@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Wapenstilstand (Vlaanderen)
+END:VALARM
+SUMMARY:Wapenstilstand (Vlaanderen)
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+BEGIN:VEVENT
+UID:48cc9c32-06e4-4d46-944b-75f759a7cc9e@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Kerstvakantie (Vlaanderen)
+END:VALARM
+SUMMARY:Kerstvakantie (Vlaanderen)
+DTSTART;VALUE=DATE:20251222
+DTEND;VALUE=DATE:20260105
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+BEGIN:VEVENT
+UID:c3ec9668-115d-4b70-8169-75a674b7e13e@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Krokusvakantie (Vlaanderen)
+END:VALARM
+SUMMARY:Krokusvakantie (Vlaanderen)
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260223
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+BEGIN:VEVENT
+UID:f59dba58-82a2-4088-8644-13a23a8f8e6b@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Paasvakantie (Vlaanderen)
+END:VALARM
+SUMMARY:Paasvakantie (Vlaanderen)
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260420
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+BEGIN:VEVENT
+UID:22cf10b7-d16b-4061-bb18-e12c949298dc@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Dag van de Arbeid (Vlaanderen)
+END:VALARM
+SUMMARY:Dag van de Arbeid (Vlaanderen)
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+BEGIN:VEVENT
+UID:d003b423-c20d-466e-92b5-f54f6ac81d66@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Hemelvaart (donderdag & vrijdag) (Vlaanderen)
+END:VALARM
+SUMMARY:Hemelvaart (donderdag & vrijdag) (Vlaanderen)
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260516
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+BEGIN:VEVENT
+UID:aa162db1-1c52-4911-a969-3a90217570b5@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Pinkstermaandag (Vlaanderen)
+END:VALARM
+SUMMARY:Pinkstermaandag (Vlaanderen)
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+BEGIN:VEVENT
+UID:f086d4d6-e860-48b3-8115-0c72473966e2@chatgpt
+DTSTAMP:20250816T153925Z
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MOZ-GENERATION:1
+CATEGORIES:Schoolvakantie,Vlaanderen
+STATUS:CONFIRMED
+SEQUENCE:0
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Herinnering - Zomervakantie (Vlaanderen)
+END:VALARM
+SUMMARY:Zomervakantie (Vlaanderen)
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260901
+DESCRIPTION:Officiële schoolvakanties en vrije dagen (Vlaamse Gemeenschap)\, schooljaar 2025-2026. Bron: Vlaanderen.be
+URL:https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties
+END:VEVENT
+END:VCALENDAR
